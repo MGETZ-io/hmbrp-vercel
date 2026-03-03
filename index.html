@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nordwind Roleplay | NWRP</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    /* Basis-Styles */
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      background: #121212;
+      color: #eee;
+    }
+    a {
+      color: #f96c00;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    header.header {
+      background: #222;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #f96c00;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+    }
+    nav ul li {
+      display: inline;
+    }
+    nav ul li a {
+      color: #eee;
+      font-weight: 500;
+    }
+
+    /* Hero / Willkommen */
+    #home {
+      text-align: center;
+      padding: 60px 20px;
+      background: #1f1f1f;
+    }
+    #home h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    #home p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .cta-btn {
+      background-color: #f96c00;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 4px;
+      font-weight: 700;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+    }
+    .cta-btn:hover {
+      background-color: #e65a00;
+    }
+
+    /* Sections */
+    section {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #f96c00;
+      text-align: center;
+    }
+    .platforms {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #222;
+      padding: 20px 30px;
+      border-radius: 8px;
+      min-width: 150px;
+      text-align: center;
+      font-weight: 600;
+      color: #eee;
+      box-shadow: 0 2px 8px rgba(249, 108, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(249, 108, 0, 0.6);
+    }
+    .card img {
+      max-height: 50px;
+      vertical-align: middle;
+    }
+
+    /* Stream Container */
+    #stream-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 20px auto;
+      max-width: 1280px;
+    }
+    #stream-container.hidden {
+      display: none;
+    }
+    #stream-container iframe {
+      border: none;
+      width: 45%;
+      height: 360px;
+      background: #000;
+      border-radius: 8px;
+    }
+
+    /* Kontakt & Footer */
+    .contact-section p {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">NWRP</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Start</a></li>
+        <li><a href="#server">Server</a></li>
+        <li><a href="https://roleplay.hustensaft.org/gesetz/" target="_blank">RP Gesetz</a></li>
+        <li><a href="https://roleplay.hustensaft.org/docs/" target="_blank">Dokumentation</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#sonderheiten">Sonderheiten</a></li>
+        <li><a href="#partner">Partner</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li><a href="https://shop.hustensaft.org" target="_blank">Merch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Stream-Embed Bereich -->
+  <div id="stream-container" class="hidden">
+    <iframe
+      id="twitch-embed"
+      src=""
+      allowfullscreen="true"
+      scrolling="no"
+      title="Twitch Stream"
+    ></iframe>
+    <iframe
+      id="kick-embed"
+      src=""
+      allowfullscreen="true"
+      scrolling="no"
+      title="Kick Stream"
+    ></iframe>
+  </div>
+
+  <!-- Willkommenstext Bereich -->
+  <section id="home" class="hero">
+    <h1 class="fade-in">Willkommen bei Nordwind Roleplay</h1>
+    <p class="fade-in">Dein realistisches Roleplay Erlebnis</p>
+    <a href="https://discord.gg/c6y74Ckt58" target="_blank" class="cta-btn slide-in">Jetzt beitreten</a>
+  </section>
+
+  <section id="server" class="server-section">
+    <h2>Unsere Plattformen</h2>
+    <div class="platforms">
+      <a href="https://www.twitch.tv/nordwindrp" target="_blank" class="card">Twitch Live</a>
+      <a href="https://kick.com/nwrp" target="_blank" class="card">Kick Stream</a>
+      <a href="https://discord.gg/c6y74Ckt58" target="_blank" class="card">Discord Community</a>
+    </div>
+  </section>
+
+  <section id="community" class="community-section">
+    <h2>Unsere Community</h2>
+    <p>Werde Teil von NWRP und erlebe spannende Roleplay Geschichten mit anderen.</p>
+    <p><strong>Hinweis:</strong> Wir kommunizieren ausschließlich über den Instant Messenger <a href="https://discord.gg/c6y74Ckt58" target="_blank">Discord</a>.</p>
+  </section>
+
+  <section id="sonderheiten" class="sonder-section">
+    <h2>Sonderheiten bei NWRP</h2>
+    <p>Erlebe bei uns einzigartige Features, realistische Wirtschaftssysteme, spannende Fraktionen und Events, die es so nur bei Nordwind Roleplay gibt.</p>
+    <div class="platforms">
+      <div class="card">Realistische Einsatzszenarien</div>
+      <div class="card">Dynamische Events</div>
+      <div class="card">Individuelle Fraktionssysteme</div>
+    </div>
+  </section>
+
+  <section id="partner" class="partner-section">
+  <h2>Unsere Partner</h2>
+  <div class="platforms">
+    <div class="card">H2M</div>
+    <div class="card">
+      <img src="SWN.png" alt="Stadtwerke Neumünster" />
+    </div>
+    <div class="card">
+      <img src="DB.png" alt="Deutsche Bahn" />
+    </div>
+    <div class="card">
+      <img src="ALDI.png" alt="Aldi" />
+    </div>
+  </div>
+</section>
+
+
+  <section id="kontakt" class="contact-section">
+    <h2>Kontakt</h2>
+    <p>Du hast Fragen? Komm auf unseren <a href="https://discord.gg/c6y74Ckt58" target="_blank">Discord Server</a>.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Nordwind Roleplay | NWRP</p>
+  </footer>
+
+  <script>
+    // Setze hier live auf true oder false
+    const live = false; // live = true = Streams anzeigen, false = Streams ausblenden
+
+    const streamContainer = document.getElementById("stream-container");
+    const homeSection = document.getElementById("home");
+    const twitchEmbed = document.getElementById("twitch-embed");
+    const kickEmbed = document.getElementById("kick-embed");
+
+    if (live) {
+      streamContainer.classList.remove("hidden");
+      homeSection.style.display = "none";
+
+      twitchEmbed.src = "https://player.twitch.tv/?channel=nordwindrp&parent=roleplay.hustensaft.org";
+      kickEmbed.src = "https://player.kick.com/nwrp";
+    } else {
+      streamContainer.classList.add("hidden");
+      homeSection.style.display = "block";
+
+      twitchEmbed.src = "";
+      kickEmbed.src = "";
+    }
+  </script>
+</body>
+</html>
